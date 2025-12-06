@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Nano Editor",
+  "description": "An AI-powered image editor using Gemini 2.5 Flash Image to intelligently modify, watermark, or clean up images based on natural language prompts.",
+  "requestFramePermissions": []
+}
